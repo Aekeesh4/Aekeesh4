@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Aekeesh Jaiswal — Developer</title>
+  <desc id="desc">A futuristic blue and violet 3D-inspired banner with layered geometric shapes and a Java developer theme.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816"/>
+      <stop offset=".52" stop-color="#101B3D"/>
+      <stop offset="1" stop-color="#071D32"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8AF7FF"/>
+      <stop offset=".48" stop-color="#398BFF"/>
+      <stop offset="1" stop-color="#9B6BFF"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1D4C83"/>
+      <stop offset="1" stop-color="#101A3B"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".55" stop-color="#BDEBFF"/>
+      <stop offset="1" stop-color="#8BBDFF"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#6CBFFF" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+  <path d="M0 270L410 180L810 360H0Z" fill="#0C2C54" opacity=".38"/>
+  <path d="M710 0L1200 0V360L1010 360Z" fill="#162D63" opacity=".34"/>
+  <g opacity=".8" stroke="#45CFFF" stroke-opacity=".28" fill="none">
+    <path d="M0 300L460 190L900 360M80 360L500 220L1050 360M780 0L1200 115M880 0L1200 85"/>
+  </g>
+  <g transform="translate(900 78)" filter="url(#glow)">
+    <path d="M95 0L190 54V164L95 218L0 164V54Z" fill="#122C5C" stroke="url(#edge)" stroke-width="3"/>
+    <path d="M95 0V109L190 54M95 109L0 54M95 109V218" fill="none" stroke="#7DEBFF" stroke-opacity=".8" stroke-width="2"/>
+    <path d="M95 109L190 164L95 218L0 164Z" fill="#173B73" opacity=".65"/>
+    <path d="M95 0L190 54L95 109L0 54Z" fill="#24538D" opacity=".55"/>
+    <path d="M95 0L190 54V164L95 218" fill="none" stroke="#9E8CFF" stroke-width="2"/>
+  </g>
+  <g transform="translate(1030 220)" opacity=".8">
+    <path d="M38 0L76 22V66L38 88L0 66V22Z" fill="url(#face)" stroke="#4BCFFF" stroke-width="2"/>
+    <path d="M38 0V44L76 22M38 44L0 22M38 44V88" fill="none" stroke="#9BEFFF" stroke-opacity=".8"/>
+  </g>
+  <g transform="translate(78 78)">
+    <rect x="0" y="0" width="7" height="150" rx="3.5" fill="url(#edge)"/>
+    <text x="34" y="78" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="800" letter-spacing="1.5" fill="#071326" opacity=".9" transform="translate(3 7)">AEKEESH JAISWAL</text>
+    <text x="34" y="78" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="800" letter-spacing="1.5" fill="url(#titleGrad)">AEKEESH JAISWAL</text>
+    <text x="37" y="124" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="4" fill="#55DFFF">JAVA  ·  SPRING BOOT  ·  REACT</text>
+    <text x="37" y="158" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="2" fill="#B7C9E8">FULL STACK DEVELOPMENT  /  DATA ANALYTICS</text>
+  </g>
+  <g fill="#8CEBFF">
+    <circle cx="820" cy="55" r="3"/><circle cx="850" cy="82" r="2"/><circle cx="790" cy="112" r="2"/>
+    <circle cx="1120" cy="48" r="3"/><circle cx="1150" cy="275" r="2"/><circle cx="840" cy="300" r="2"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="358" rx="27" fill="none" stroke="url(#edge)" stroke-opacity=".65" stroke-width="2"/>
+</svg>
