@@ -1,56 +1,60 @@
 
-<!-- ===================================================== -->
-<!--                  3D FUTURISTIC HEADER                  -->
-<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--               AEKEESH JAISWAL                      -->
+<!-- ================================================== -->
+
+<h1 align="center">
+  ⚡ AEKEESH JAISWAL
+</h1>
+
+<h3 align="center">
+  FULL STACK DEVELOPER | JAVA DEVELOPER | DATA ANALYTICS
+</h3>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020024,40:090979,100:00D4FF&text=AEKEESH%20JAISWAL&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=FULL%20STACK%20DEVELOPER%20%7C%20DATA%20ANALYTICS&descSize=15&descAlignY=60" />
+  Building practical applications through code, creativity and technology.
 </p>
 
-<!-- ===================================================== -->
-<!--                    TYPING EFFECT                       -->
-<!-- ===================================================== -->
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+React;Data+Analytics" />
+  ◈ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ◈
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILDING-REAL_WORLD_PROJECTS-00D4FF?style=for-the-badge&labelColor=020024" />
-  <img src="https://img.shields.io/badge/OPEN_SOURCE-CONTRIBUTOR-7B61FF?style=for-the-badge&labelColor=020024" />
+  <b>JAVA</b> &nbsp; ◆ &nbsp;
+  <b>SPRING BOOT</b> &nbsp; ◆ &nbsp;
+  <b>REACT</b> &nbsp; ◆ &nbsp;
+  <b>DATA ANALYTICS</b>
 </p>
 
 ---
 
-<!-- ===================================================== -->
-<!--                     ABOUT ME                           -->
-<!-- ===================================================== -->
-
-<h2 align="center">◈ ABOUT ME</h2>
+## 👨‍💻 ABOUT ME
 
 <table>
 <tr>
-<td width="30%" align="center">
-  <img src="./photo.jpg" width="180" alt="Aekeesh Jaiswal" />
+<td width="30%" align="center" valign="middle">
+  <img src="./photo.jpg" width="180" alt="Aekeesh Jaiswal"/>
   <br/><br/>
-  <img src="https://img.shields.io/badge/DEVELOPER-00D4FF?style=for-the-badge&labelColor=020024" />
+  <b>AEKEESH JAISWAL</b>
+  <br/>
+  <sub>Full Stack Developer</sub>
 </td>
 <td width="70%" valign="middle">
 
-### Hey, I'm Aekeesh Jaiswal 👋
+Hi! I'm **Aekeesh Jaiswal**, a Computer Science and Engineering undergraduate at **SRM Institute of Science and Technology**, graduating in 2027.
 
-I'm a Computer Science and Engineering undergraduate at **SRM Institute of Science and Technology**, graduating in 2027.
+I enjoy developing full-stack applications, integrating AI into software solutions and exploring data analytics.
 
-I'm passionate about developing full-stack applications, exploring AI-powered solutions, and transforming raw data into meaningful business insights.
+**A little about me:**
 
-- 🎓 B.Tech CSE @ SRM IST
-- 💻 Full Stack Development
-- ☕ Java & Spring Boot Development
-- 📊 Data Analytics & Visualization
-- 🤖 AI Integration using Google Gemini API
+- 🎓 B.Tech CSE, SRM IST (2027)
+- ☕ Java and Spring Boot Development
+- 🌐 Full Stack Development with React
+- 📊 Data Analytics and Business Intelligence
+- 🤖 AI-powered application development
 - 🌍 Open Source Contributor – GirlScript Summer of Code 2025
 
-**My approach:** Learn. Build. Test. Improve. Repeat.
+**My mindset:** Keep learning, keep building and keep improving.
 
 </td>
 </tr>
@@ -58,142 +62,127 @@ I'm passionate about developing full-stack applications, exploring AI-powered so
 
 ---
 
-<!-- ===================================================== -->
-<!--                    CONNECT WITH ME                     -->
-<!-- ===================================================== -->
-
-<h2 align="center">◈ CONNECT WITH ME</h2>
+## 🌐 CONNECT WITH ME
 
 <p align="center">
   <a href="mailto:aj8404@srmist.edu.in">
-    <img src="https://img.shields.io/badge/GMAIL-EMAIL-DB4437?style=for-the-badge&logo=gmail&logoColor=white" />
+    Email
   </a>
+  &nbsp; ◆ &nbsp;
   <a href="https://www.linkedin.com/in/aekeesh-jaiswal-9bb837303/">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    LinkedIn
   </a>
+  &nbsp; ◆ &nbsp;
   <a href="https://leetcode.com/u/Aekeesh/">
-    <img src="https://img.shields.io/badge/LEETCODE-PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+    LeetCode
   </a>
-  <a href="https://charismatic-perfection-production-e18e.up.railway.app">
-    <img src="https://img.shields.io/badge/XENO_CRM-LIVE_DEMO-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  &nbsp; ◆ &nbsp;
+  <a href="https://github.com/Aekeesh4">
+    GitHub
   </a>
+</p>
+
+<p align="center">
+  <sub>aj8404@srmist.edu.in</sub>
 </p>
 
 ---
 
-<!-- ===================================================== -->
-<!--                     TECH STACK                         -->
-<!-- ===================================================== -->
+## ⚙️ TECHNICAL SKILLS
 
-<h2 align="center">◈ TECH ARSENAL</h2>
+### ☕ Programming Languages
 
-<h3 align="center">💻 Programming Languages</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,cpp,js,ts&theme=dark" />
+<p>
+  <b>Java</b> &nbsp; | &nbsp;
+  Python &nbsp; | &nbsp;
+  JavaScript &nbsp; | &nbsp;
+  TypeScript
 </p>
 
-<h3 align="center">🌐 Frontend Development</h3>
+### 🌐 Frontend Development
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap&theme=dark" />
+<p>
+  React.js &nbsp; | &nbsp;
+  Vite &nbsp; | &nbsp;
+  Tailwind CSS &nbsp; | &nbsp;
+  Bootstrap
 </p>
 
-<h3 align="center">⚙️ Backend & Database</h3>
+### ⚡ Backend Development
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,mysql&theme=dark" />
+<p>
+  Spring Boot &nbsp; | &nbsp;
+  Node.js
 </p>
 
-<h3 align="center">📊 Data Analytics & AI</h3>
+### 🗄️ Database
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<p>
+  MySQL
 </p>
 
-<h3 align="center">🔧 Tools & Version Control</h3>
+### 📊 Data Analytics & AI
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github&theme=dark" />
+<p>
+  Pandas &nbsp; | &nbsp;
+  NumPy &nbsp; | &nbsp;
+  Power BI &nbsp; | &nbsp;
+  Google Gemini API
+</p>
+
+### 🔧 Tools
+
+<p>
+  Git &nbsp; | &nbsp;
+  GitHub
 </p>
 
 ---
 
-<!-- ===================================================== -->
-<!--                   FEATURED PROJECTS                    -->
-<!-- ===================================================== -->
-
-<h2 align="center">◈ FEATURED PROJECTS</h2>
+## 🚀 FEATURED PROJECTS
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">🤖 XENO CRM</h3>
+### 🤖 Xeno CRM
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI_POWERED-7B61FF?style=for-the-badge" />
-</p>
+**AI-Assisted Customer Relationship Management**
 
-<p align="center">
-  <b>AI-Assisted Customer Relationship Management</b>
-</p>
+A full-stack CRM application designed to simplify customer and lead management with AI-powered assistance.
 
-A full-stack CRM application designed to simplify customer relationship management with AI-powered assistance.
-
-**Key Features**
-
-- Role-based authentication
+**Features**
+- Role-based login
 - Lead management
 - Dashboard analytics
-- AI-powered assistant
+- AI assistant
 - Gemini API integration
 
-**Technology Stack**
+**Tech Stack**
 
 `React` `Spring Boot` `MySQL` `JWT` `Gemini API`
 
-<p align="center">
-  <a href="https://charismatic-perfection-production-e18e.up.railway.app">
-    <img src="https://img.shields.io/badge/EXPLORE_LIVE_DEMO-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=black" />
-  </a>
-</p>
-
 </td>
-
 <td width="50%" valign="top">
 
-<h3 align="center">📊 SALES ANALYTICS</h3>
+### 📊 Sales & Profitability Analytics
 
-<p align="center">
-  <img src="https://img.shields.io/badge/DATA_ANALYTICS-00BFA6?style=for-the-badge" />
-</p>
+**Data Analytics & Visualization**
 
-<p align="center">
-  <b>Sales & Profitability Analytics</b>
-</p>
+A business analytics project focused on understanding sales performance and profitability through data analysis and interactive dashboards.
 
-A data analytics project focused on analyzing sales transactions and understanding business profitability through interactive dashboards.
-
-**Key Highlights**
-
+**Highlights**
 - 64K+ transactions analyzed
 - 3-page Power BI dashboard
-- Sales performance analysis
-- Profitability insights
+- Sales and profitability analysis
 
-**Technology Stack**
+**Tech Stack**
 
 `Python` `Pandas` `Power BI`
 
-<p align="center">
-  <a href="https://github.com/Aekeesh4/sales-profitability-analytics">
-    <img src="https://img.shields.io/badge/VIEW_GITHUB_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+**Project Repository**
+
+[View Source Code →](https://github.com/Aekeesh4/sales-profitability-analytics)
 
 </td>
 </tr>
@@ -201,75 +190,63 @@ A data analytics project focused on analyzing sales transactions and understandi
 
 ---
 
-<!-- ===================================================== -->
-<!--                    LEETCODE STATS                      -->
-<!-- ===================================================== -->
-
-<h2 align="center">◈ LEETCODE JOURNEY</h2>
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/Aekeesh?theme=dark&ext=heatmap" alt="Aekeesh LeetCode Statistics" />
-</p>
+## 🧩 LEETCODE
 
 <p align="center">
   <a href="https://leetcode.com/u/Aekeesh/">
-    <img src="https://img.shields.io/badge/VIEW_LEETCODE_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+    **Visit My LeetCode Profile →**
   </a>
 </p>
 
 ---
 
-<!-- ===================================================== -->
-<!--                    GITHUB STATS                        -->
-<!-- ===================================================== -->
-
-<h2 align="center">◈ GITHUB PERFORMANCE</h2>
+## 📈 GITHUB ACTIVITY
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Aekeesh4&show_icons=true&hide_border=true&bg_color=00000000&title_color=00D4FF&icon_color=7B61FF&text_color=808080" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aekeesh4&layout=compact&hide_border=true&bg_color=00000000&title_color=00D4FF&text_color=808080" />
+  <a href="https://github.com/Aekeesh4">
+    <b>Explore My GitHub Repositories and Contributions →</b>
+  </a>
 </p>
 
 <p align="center">
-  <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=Aekeesh4&hide_border=true&background=00000000&ring=00D4FF&fire=7B61FF&currStreakLabel=00D4FF&sideLabels=00D4FF&dates=808080" />
-</p>
-
----
-
-<!-- ===================================================== -->
-<!--                  CERTIFICATIONS                        -->
-<!-- ===================================================== -->
-
-<h2 align="center">◈ CERTIFICATIONS & ACHIEVEMENTS</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/NPTEL-Natural_Language_Processing_(Elite)-00599C?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/NPTEL-Data_Structures_and_Algorithms_using_Java-00599C?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/GIRLSCRIPT-SUMMER_OF_CODE_2025-7B61FF?style=for-the-badge" />
-</p>
-
-<p align="center">
-  🌍 Open Source Contributor
+  <sub>
+    GitHub automatically displays the contribution graph and activity
+    on the profile page.
+  </sub>
 </p>
 
 ---
 
-<!-- ===================================================== -->
-<!--                       FOOTER                           -->
-<!-- ===================================================== -->
+## 🏆 CERTIFICATIONS & ACHIEVEMENTS
 
-<h3 align="center">⚡ BUILDING THE FUTURE, ONE COMMIT AT A TIME.</h3>
+- **NPTEL:** Natural Language Processing – Elite
+- **NPTEL:** Data Structures and Algorithms using Java
+- **GirlScript Summer of Code 2025:** Open Source Contributor
+
+---
 
 <p align="center">
-  <i>Code • Create • Innovate • Repeat</i>
+  <b>⚡ CODE. BUILD. LEARN. REPEAT.</b>
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:020024,40:090979,100:00D4FF&section=footer" />
+  <i>Turning ideas into practical software solutions.</i>
+</p>
+
+<p align="center">
+  ◈ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ◈
+</p>
+
+<p align="center">
+  <a href="https://github.com/Aekeesh4">
+    GitHub Profile
+  </a>
+  &nbsp; | &nbsp;
+  <a href="https://www.linkedin.com/in/aekeesh-jaiswal-9bb837303/">
+    LinkedIn
+  </a>
+  &nbsp; | &nbsp;
+  <a href="https://leetcode.com/u/Aekeesh/">
+    LeetCode
+  </a>
 </p>
