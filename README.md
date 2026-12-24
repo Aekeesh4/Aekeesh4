@@ -2,11 +2,13 @@
 <!--                 AEKEESH JAISWAL                    -->
 <!-- ================================================== -->
 
-<h1 align="center">⚡ Aekeesh Jaiswal</h1>
-
-<h3 align="center">Java Backend Developer · Full Stack Developer · Data Analytics</h3>
+<p align="center">
+  <img src="./assets/profile-hero.svg" width="100%" alt="Aekeesh Jaiswal — Java, Spring Boot, React and Data Analytics" />
+</p>
 
 <p align="center">
+  <strong>JAVA BACKEND DEVELOPER · FULL STACK DEVELOPER · DATA ANALYTICS</strong>
+  <br/>
   Building practical software solutions with Java, Spring Boot, React and data.
 </p>
 
