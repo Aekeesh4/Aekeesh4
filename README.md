@@ -22,27 +22,22 @@
 
 ## 👨‍💻 About Me
 
-<table>
-  <tr>
-    <td width="25%" align="center" valign="middle">
-      <img src="https://avatars.githubusercontent.com/u/177359033?v=4" width="160" alt="Aekeesh Jaiswal GitHub avatar" />
-      <br/><br/>
-      <strong>Aekeesh Jaiswal</strong>
-    </td>
-    <td valign="middle">
-      I'm a Computer Science and Engineering undergraduate at <strong>SRM Institute of Science and Technology</strong>, graduating in 2027.
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/177359033?v=4" width="130" alt="Aekeesh Jaiswal GitHub avatar" />
+  <br/>
+  <strong>Aekeesh Jaiswal</strong>
+</p>
 
-      I enjoy building full-stack applications, integrating AI into software and turning data into useful insights.
+I'm a Computer Science and Engineering undergraduate at **SRM Institute of Science and Technology**, graduating in 2027.
 
-      - 🎓 B.Tech CSE, SRM IST — 2027
-      - ☕ Java and Spring Boot development
-      - 🌐 Full-stack development with React
-      - 📊 Data analytics and business intelligence
-      - 🤖 AI integration with Google Gemini API
-      - 🌍 Open-source contributor — GirlScript Summer of Code 2025
-    </td>
-  </tr>
-</table>
+I enjoy building full-stack applications, integrating AI into software and turning data into useful insights.
+
+- 🎓 B.Tech CSE, SRM IST — 2027
+- ☕ Java and Spring Boot development
+- 🌐 Full-stack development with React
+- 📊 Data analytics and business intelligence
+- 🤖 AI integration with Google Gemini API
+- 🌍 Open-source contributor — GirlScript Summer of Code 2025
 
 ---
 
